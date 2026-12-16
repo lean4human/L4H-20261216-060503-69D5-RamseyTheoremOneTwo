@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "没有弧时仍需嵌入全部孤立顶点。",
+      "clause": "full-claim",
+      "conclusion": "一个单射同时保留每条替代路径的两条有向边。",
+      "definitions": "弧编号独立。步号零、一、二分别访问尾点、新点、头点。",
+      "dependencies": "单射和有限和类型保留互异性。取任意足够大的锦标赛的指定大小诱导子图可得原界。",
+      "hypotheses": "端点按拓扑序严格递增，恰能重新标记每个有限无环输入。",
+      "nonvacuity": "两点间两条同向弧给两个不同内点，确实需要分开编码。",
+      "quantifiers": "任取顶点数、弧数、两端映射与指定阶数上的每种锦标赛。",
+      "scope_and_credit": "Ai、Shi、Yuster 的定理 1.2，第四节给出证明。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "76fc995e04cfb8d59d177c418071704935ad5a29c4f746f2ae0881f5db87942d",
+  "repository": "lean4human/L4H-20261216-060503-69D5-RamseyTheoremOneTwo",
+  "reviewer_operation": "site-review-2-fKvF5qqsMte95SF6GLO6j0fJ9u9jjDLfpKPqJR1lI",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 2 页定理 1.2 与第 8 至 10 页证明按重数求和，13 倍的候选总数恰为 顶点数的二十六倍加弧数的五百四十六倍。 两项系数不同。统一用 546 倍细分顶点数不能恢复分支点的较小系数。",
+  "source_digest": "924c67ae9f65a12eeac8555a96079980c619599ff45fea7e4df7c296ea44d1df",
+  "target_id": "proposition"
+}
